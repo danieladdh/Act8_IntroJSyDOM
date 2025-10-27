@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 10px;
+        }
+        #btn{
+            margin-top: 10px;
+        }
+         body{
+            margin: 0;
+        }
+        header{
+            background-color: black;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header nav ul{
+            list-style: none;
+            display: flex;
+        }
+        header nav ul a{
+            text-decoration: none;
+            color: white;
+            margin-right: 50px;
+        }
+    </style>
+    <script>
+        function ocultarMostrar(){
+            var txt;
+            if(document.querySelector('#btn').value=="Ocultar"){
+                document.querySelector('#img').style.visibility="hidden";
+                txt="Mostrar";
+            }else{
+                document.querySelector('#img').style.visibility="visible";
+                txt="Ocultar";
+            }
+            document.querySelector('#btn').value=txt;
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Ejercicios</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ejercicio1.html">1</a></li>
+                <li><a href="ejercicio2.html">2</a></li>
+                <li><a href="ejercicio3.html">3</a></li>
+                <li><a href="ejercicio4.html">4</a></li>
+                <li><a href="ejercicio5.html">5</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h1>Ejercicio 3: Mostrar y ocultar una imagen</h1>
+        <img id="img" src="images/light.jpg" alt="">
+        <input id="btn" type="button" value="Ocultar" onclick="ocultarMostrar();">
+    </section>
+
+</body>
+</html>

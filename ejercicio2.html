@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        header{
+            background-color: black;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header nav ul{
+            list-style: none;
+            display: flex;
+        }
+        header nav ul a{
+            text-decoration: none;
+            color: white;
+            margin-right: 50px;
+        }
+        div{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+    <script>
+        function cambiarColor(){
+            const notas=document.getElementsByClassName('nota');
+            var btnTxt;
+            if(document.getElementById('btn').value=="Cambiar"){
+                for(var i=0; i<notas.length; i++){
+                    notas[i].style.color="green";
+                }
+                btnTxt="Regresar";
+            }else{
+                for(var i=0; i<notas.length; i++){
+                notas[i].style.color="black";
+                }
+                btnTxt="Cambiar";
+            }
+            document.getElementById('btn').value=btnTxt;
+
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Ejercicios</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ejercicio1.html">1</a></li>
+                <li><a href="ejercicio2.html">2</a></li>
+                <li><a href="ejercicio3.html">3</a></li>
+                <li><a href="ejercicio4.html">4</a></li>
+                <li><a href="ejercicio5.html">5</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div>
+        <h1>Ejercicio 2: Cambiar color de varios elementos</h1>
+        <p class="nota">Hola, bienvenido al ejercicio 2.</p>
+        <p class="nota">Estos textos van a cambiar de color.</p>
+        <p class="nota">Da clic en el boton.</p>
+        <input type="button" value="Cambiar" id="btn" onclick="cambiarColor();">
+    </div>
+</body>
+</html>

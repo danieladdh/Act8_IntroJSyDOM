@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4</title>
+    <style>
+        div{
+            display: flex;
+        }
+        section{
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+        }
+         body{
+            margin: 0;
+        }
+        header{
+            background-color: black;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header nav ul{
+            list-style: none;
+            display: flex;
+        }
+        header nav ul a{
+            text-decoration: none;
+            color: white;
+            margin-right: 50px;
+        }
+        #div-general{
+            margin-top: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+    <script>
+        function cambiarColor(){
+            const sections = document.querySelectorAll('section');
+            var txt;
+            if(document.getElementById('btn').value=="Cambiar color"){
+                sections.forEach((section, index) => {
+                    section.style.backgroundColor="green";
+                })
+                txt="Regresar";
+            }else{
+                sections.forEach((section, index) => {
+                    section.style.backgroundColor="white";
+                })
+                txt="Cambiar color";
+            }
+            document.getElementById('btn').value=txt;
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Ejercicios</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ejercicio1.html">1</a></li>
+                <li><a href="ejercicio2.html">2</a></li>
+                <li><a href="ejercicio3.html">3</a></li>
+                <li><a href="ejercicio4.html">4</a></li>
+                <li><a href="ejercicio5.html">5</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="div-general">
+        <h1>Ejercicio 4: Cambiar el fondo de varias secciones</h1>
+        <div>
+            <section></section>
+            <section></section>
+            <section></section>
+        </div>
+        <input id="btn" type="button" value="Cambiar color" onclick="cambiarColor();"> 
+    </div>
+    
+</body>
+</html>
